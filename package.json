@@ -1,0 +1,17 @@
+{
+  "name": "placement-company-recommender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GA-based company recommendation platform for engineering students",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dataset:prepare": "npm run dataset:prepare --prefix server",
+    "dataset:download": "npm run dataset:download --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

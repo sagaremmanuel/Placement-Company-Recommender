@@ -1,0 +1,10102 @@
+[
+  {
+    "company": "Deloitte 0",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "react",
+      "python",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 15.0
+  },
+  {
+    "company": "Freshworks 1",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "python",
+      "aws",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 28.9
+  },
+  {
+    "company": "Infosys 2",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "docker",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 39.8
+  },
+  {
+    "company": "Razorpay 3",
+    "role": "ML Engineer",
+    "required_skills": [
+      "system design",
+      "ml",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 16.7
+  },
+  {
+    "company": "Oracle 4",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "dsa",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 24.9
+  },
+  {
+    "company": "Tech Mahindra 5",
+    "role": "Backend Developer",
+    "required_skills": [
+      "sql",
+      "ml",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 27.2
+  },
+  {
+    "company": "Razorpay 6",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "aws",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 20.3
+  },
+  {
+    "company": "Swiggy 7",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "aws",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 3.4
+  },
+  {
+    "company": "Wipro 8",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "react",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 17.1
+  },
+  {
+    "company": "Netflix 9",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "java",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 44.5
+  },
+  {
+    "company": "Deloitte 10",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "python",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.1
+  },
+  {
+    "company": "Reliance Jio 11",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "sql",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 32.4
+  },
+  {
+    "company": "Adobe 12",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 15.2
+  },
+  {
+    "company": "Meta 13",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "react",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 25.3
+  },
+  {
+    "company": "IBM 14",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "aws",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 29.9
+  },
+  {
+    "company": "Zomato 15",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "sql",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 11.3
+  },
+  {
+    "company": "Infosys 16",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 24.6
+  },
+  {
+    "company": "KPMG 17",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "sql",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.5
+  },
+  {
+    "company": "Accenture 18",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "sql",
+      "system design",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 9.0
+  },
+  {
+    "company": "Oracle 19",
+    "role": "ML Engineer",
+    "required_skills": [
+      "docker",
+      "python",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 8.0
+  },
+  {
+    "company": "Salesforce 20",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "docker",
+      "python",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Zoho 21",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 12.5
+  },
+  {
+    "company": "IBM 22",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 20.1
+  },
+  {
+    "company": "Freshworks 23",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 23.7
+  },
+  {
+    "company": "Amazon 24",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "sql",
+      "python",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "Microsoft 25",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "node.js",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 36.8
+  },
+  {
+    "company": "Deloitte 26",
+    "role": "Software Engineer",
+    "required_skills": [
+      "sql",
+      "react",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 10.7
+  },
+  {
+    "company": "EY 27",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "docker",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 19.3
+  },
+  {
+    "company": "Cognizant 28",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 20.2
+  },
+  {
+    "company": "Reliance Jio 29",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "react",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 29.7
+  },
+  {
+    "company": "Zomato 30",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 24.2
+  },
+  {
+    "company": "Cognizant 31",
+    "role": "ML Engineer",
+    "required_skills": [
+      "sql",
+      "aws",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 45.0
+  },
+  {
+    "company": "Meta 32",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "python",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 16.1
+  },
+  {
+    "company": "EY 33",
+    "role": "Backend Developer",
+    "required_skills": [
+      "sql",
+      "java",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 10.8
+  },
+  {
+    "company": "Salesforce 34",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "ml",
+      "react",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 20.1
+  },
+  {
+    "company": "Apple 35",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 23.4
+  },
+  {
+    "company": "Freshworks 36",
+    "role": "ML Engineer",
+    "required_skills": [
+      "docker",
+      "react",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 37.0
+  },
+  {
+    "company": "Tech Mahindra 37",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "ml",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 36.4
+  },
+  {
+    "company": "Accenture 38",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "java",
+      "node.js",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 11.8
+  },
+  {
+    "company": "Oracle 39",
+    "role": "ML Engineer",
+    "required_skills": [
+      "system design",
+      "sql",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 10.3
+  },
+  {
+    "company": "Paytm 40",
+    "role": "Data Scientist",
+    "required_skills": [
+      "docker",
+      "node.js",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 43.8
+  },
+  {
+    "company": "Meta 41",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "react",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 43.1
+  },
+  {
+    "company": "Oracle 42",
+    "role": "Software Engineer",
+    "required_skills": [
+      "java",
+      "node.js",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 23.2
+  },
+  {
+    "company": "Paytm 43",
+    "role": "Data Scientist",
+    "required_skills": [
+      "java",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 41.7
+  },
+  {
+    "company": "KPMG 44",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "aws",
+      "sql",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 12.0
+  },
+  {
+    "company": "Cognizant 45",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 23.8
+  },
+  {
+    "company": "Cognizant 46",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "react",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 8.5
+  },
+  {
+    "company": "Capgemini 47",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "sql",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 12.4
+  },
+  {
+    "company": "EY 48",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "python",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 30.8
+  },
+  {
+    "company": "Microsoft 49",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "sql",
+      "react",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 19.8
+  },
+  {
+    "company": "Infosys 50",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "java",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 43.7
+  },
+  {
+    "company": "Zoho 51",
+    "role": "Software Engineer",
+    "required_skills": [
+      "node.js",
+      "sql",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 8.0
+  },
+  {
+    "company": "Wipro 52",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "system design",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 40.4
+  },
+  {
+    "company": "Amazon 53",
+    "role": "Backend Developer",
+    "required_skills": [
+      "dsa",
+      "ml",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 30.7
+  },
+  {
+    "company": "Google 54",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "ml",
+      "docker",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 28.1
+  },
+  {
+    "company": "Capgemini 55",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "react",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.4
+  },
+  {
+    "company": "Oracle 56",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "docker",
+      "node.js",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 35.7
+  },
+  {
+    "company": "Zomato 57",
+    "role": "Data Scientist",
+    "required_skills": [
+      "aws",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 21.9
+  },
+  {
+    "company": "Swiggy 58",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 25.9
+  },
+  {
+    "company": "Reliance Jio 59",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "system design",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 32.2
+  },
+  {
+    "company": "Accenture 60",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "ml",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 35.9
+  },
+  {
+    "company": "Google 61",
+    "role": "Backend Developer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 41.7
+  },
+  {
+    "company": "Amazon 62",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "ml",
+      "java",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 9.0
+  },
+  {
+    "company": "Tech Mahindra 63",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 15.3
+  },
+  {
+    "company": "Netflix 64",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "system design",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 34.1
+  },
+  {
+    "company": "EY 65",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "docker",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 22.7
+  },
+  {
+    "company": "Amazon 66",
+    "role": "ML Engineer",
+    "required_skills": [
+      "docker",
+      "react",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 40.0
+  },
+  {
+    "company": "Oracle 67",
+    "role": "Backend Developer",
+    "required_skills": [
+      "dsa",
+      "node.js",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 24.2
+  },
+  {
+    "company": "Google 68",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "dsa",
+      "python",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 40.3
+  },
+  {
+    "company": "Adobe 69",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 42.5
+  },
+  {
+    "company": "Swiggy 70",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "sql",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 21.4
+  },
+  {
+    "company": "Freshworks 71",
+    "role": "ML Engineer",
+    "required_skills": [
+      "java",
+      "react",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 9.1
+  },
+  {
+    "company": "Oracle 72",
+    "role": "ML Engineer",
+    "required_skills": [
+      "java",
+      "system design",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 32.8
+  },
+  {
+    "company": "Capgemini 73",
+    "role": "ML Engineer",
+    "required_skills": [
+      "docker",
+      "sql",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 41.6
+  },
+  {
+    "company": "Adobe 74",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "dsa",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.8
+  },
+  {
+    "company": "Zomato 75",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "dsa",
+      "react",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 27.5
+  },
+  {
+    "company": "Microsoft 76",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 15.0
+  },
+  {
+    "company": "Amazon 77",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "sql",
+      "system design",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 10.3
+  },
+  {
+    "company": "EY 78",
+    "role": "Data Scientist",
+    "required_skills": [
+      "docker",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 36.2
+  },
+  {
+    "company": "Adobe 79",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "aws",
+      "java",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 37.2
+  },
+  {
+    "company": "Adobe 80",
+    "role": "Software Engineer",
+    "required_skills": [
+      "ml",
+      "python",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 8.3
+  },
+  {
+    "company": "Apple 81",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "python",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 39.7
+  },
+  {
+    "company": "Google 82",
+    "role": "Software Engineer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 14.6
+  },
+  {
+    "company": "Netflix 83",
+    "role": "Software Engineer",
+    "required_skills": [
+      "sql",
+      "java",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 21.8
+  },
+  {
+    "company": "Google 84",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "java",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 3.4
+  },
+  {
+    "company": "Google 85",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "docker",
+      "aws",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 7.4
+  },
+  {
+    "company": "KPMG 86",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "react",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 32.2
+  },
+  {
+    "company": "Microsoft 87",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "node.js",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 20.0
+  },
+  {
+    "company": "Meta 88",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 9.9
+  },
+  {
+    "company": "Zoho 89",
+    "role": "ML Engineer",
+    "required_skills": [
+      "system design",
+      "aws",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 4.1
+  },
+  {
+    "company": "Microsoft 90",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 40.9
+  },
+  {
+    "company": "Apple 91",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "node.js",
+      "java",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Reliance Jio 92",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "docker",
+      "sql",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 42.4
+  },
+  {
+    "company": "Amazon 93",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "python",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 29.3
+  },
+  {
+    "company": "Freshworks 94",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "docker",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 10.6
+  },
+  {
+    "company": "Paytm 95",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "node.js",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 41.6
+  },
+  {
+    "company": "EY 96",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "system design",
+      "react",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 43.6
+  },
+  {
+    "company": "Reliance Jio 97",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "ml",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 38.9
+  },
+  {
+    "company": "HCL 98",
+    "role": "Software Engineer",
+    "required_skills": [
+      "java",
+      "react",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 26.3
+  },
+  {
+    "company": "Oracle 99",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "python",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 4.2
+  },
+  {
+    "company": "TCS 100",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "sql",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 25.6
+  },
+  {
+    "company": "Razorpay 101",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "react",
+      "python",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 41.7
+  },
+  {
+    "company": "Zomato 102",
+    "role": "Software Engineer",
+    "required_skills": [
+      "docker",
+      "ml",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 20.1
+  },
+  {
+    "company": "Paytm 103",
+    "role": "ML Engineer",
+    "required_skills": [
+      "python",
+      "aws",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 21.3
+  },
+  {
+    "company": "Zomato 104",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "ml",
+      "python",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 21.2
+  },
+  {
+    "company": "Infosys 105",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 14.1
+  },
+  {
+    "company": "Infosys 106",
+    "role": "ML Engineer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 30.3
+  },
+  {
+    "company": "KPMG 107",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "docker",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 38.8
+  },
+  {
+    "company": "Tech Mahindra 108",
+    "role": "Software Engineer",
+    "required_skills": [
+      "system design",
+      "sql",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 5.6
+  },
+  {
+    "company": "Wipro 109",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "ml",
+      "sql",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 6.2
+  },
+  {
+    "company": "Google 110",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "sql",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 34.9
+  },
+  {
+    "company": "Wipro 111",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "aws",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 41.0
+  },
+  {
+    "company": "Razorpay 112",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "sql",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 3.4
+  },
+  {
+    "company": "Adobe 113",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "sql",
+      "python",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 15.0
+  },
+  {
+    "company": "Salesforce 114",
+    "role": "ML Engineer",
+    "required_skills": [
+      "java",
+      "system design",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 8.2
+  },
+  {
+    "company": "Zomato 115",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "java",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "Amazon 116",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "python",
+      "java",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 36.6
+  },
+  {
+    "company": "Infosys 117",
+    "role": "Backend Developer",
+    "required_skills": [
+      "python",
+      "sql",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 19.9
+  },
+  {
+    "company": "Oracle 118",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "dsa",
+      "sql",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 18.3
+  },
+  {
+    "company": "Adobe 119",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "docker",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "Deloitte 120",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 36.1
+  },
+  {
+    "company": "TCS 121",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "sql",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 34.1
+  },
+  {
+    "company": "Razorpay 122",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "react",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 43.0
+  },
+  {
+    "company": "HCL 123",
+    "role": "Software Engineer",
+    "required_skills": [
+      "python",
+      "java",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 40.1
+  },
+  {
+    "company": "Salesforce 124",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 16.0
+  },
+  {
+    "company": "Flipkart 125",
+    "role": "ML Engineer",
+    "required_skills": [
+      "system design",
+      "aws",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 4.0
+  },
+  {
+    "company": "Swiggy 126",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "react",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 26.9
+  },
+  {
+    "company": "Razorpay 127",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 7.6
+  },
+  {
+    "company": "Infosys 128",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "ml",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 17.8
+  },
+  {
+    "company": "Infosys 129",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "node.js",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 23.6
+  },
+  {
+    "company": "Freshworks 130",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "docker",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 40.7
+  },
+  {
+    "company": "Tech Mahindra 131",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "ml",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 4.2
+  },
+  {
+    "company": "EY 132",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "sql",
+      "node.js",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 30.7
+  },
+  {
+    "company": "Amazon 133",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "system design",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 10.9
+  },
+  {
+    "company": "Oracle 134",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 42.7
+  },
+  {
+    "company": "Zomato 135",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "react",
+      "python",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 17.8
+  },
+  {
+    "company": "Zomato 136",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "ml",
+      "sql",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 17.4
+  },
+  {
+    "company": "Netflix 137",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 31.7
+  },
+  {
+    "company": "Microsoft 138",
+    "role": "Data Scientist",
+    "required_skills": [
+      "docker",
+      "react",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 24.5
+  },
+  {
+    "company": "Zoho 139",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "ml",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 28.0
+  },
+  {
+    "company": "Tech Mahindra 140",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 34.6
+  },
+  {
+    "company": "Infosys 141",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "system design",
+      "python",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 7.1
+  },
+  {
+    "company": "Zoho 142",
+    "role": "ML Engineer",
+    "required_skills": [
+      "dsa",
+      "system design",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 8.3
+  },
+  {
+    "company": "Capgemini 143",
+    "role": "Software Engineer",
+    "required_skills": [
+      "java",
+      "react",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 3.4
+  },
+  {
+    "company": "Cognizant 144",
+    "role": "Data Scientist",
+    "required_skills": [
+      "aws",
+      "dsa",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 39.0
+  },
+  {
+    "company": "Deloitte 145",
+    "role": "Software Engineer",
+    "required_skills": [
+      "system design",
+      "ml",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "Flipkart 146",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "system design",
+      "python",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 12.5
+  },
+  {
+    "company": "Paytm 147",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "sql",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 41.1
+  },
+  {
+    "company": "TCS 148",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "docker",
+      "react",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 20.4
+  },
+  {
+    "company": "Wipro 149",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 37.0
+  },
+  {
+    "company": "Swiggy 150",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "docker",
+      "java",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 40.8
+  },
+  {
+    "company": "Google 151",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 8.5
+  },
+  {
+    "company": "Amazon 152",
+    "role": "Backend Developer",
+    "required_skills": [
+      "docker",
+      "react",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 23.3
+  },
+  {
+    "company": "Zoho 153",
+    "role": "Data Scientist",
+    "required_skills": [
+      "java",
+      "sql",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 24.1
+  },
+  {
+    "company": "Freshworks 154",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "java",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 27.2
+  },
+  {
+    "company": "Cognizant 155",
+    "role": "Data Scientist",
+    "required_skills": [
+      "java",
+      "ml",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 25.8
+  },
+  {
+    "company": "KPMG 156",
+    "role": "Data Scientist",
+    "required_skills": [
+      "react",
+      "dsa",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.7
+  },
+  {
+    "company": "Apple 157",
+    "role": "Backend Developer",
+    "required_skills": [
+      "java",
+      "react",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 9.3
+  },
+  {
+    "company": "EY 158",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "react",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 21.9
+  },
+  {
+    "company": "Adobe 159",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "ml",
+      "dsa",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 17.9
+  },
+  {
+    "company": "Deloitte 160",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "aws",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "Salesforce 161",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "python",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 39.3
+  },
+  {
+    "company": "Zoho 162",
+    "role": "ML Engineer",
+    "required_skills": [
+      "ml",
+      "python",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 27.8
+  },
+  {
+    "company": "Cognizant 163",
+    "role": "Software Engineer",
+    "required_skills": [
+      "ml",
+      "java",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 30.2
+  },
+  {
+    "company": "Apple 164",
+    "role": "ML Engineer",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.7
+  },
+  {
+    "company": "Zomato 165",
+    "role": "Software Engineer",
+    "required_skills": [
+      "dsa",
+      "docker",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 6.0
+  },
+  {
+    "company": "Swiggy 166",
+    "role": "Backend Developer",
+    "required_skills": [
+      "java",
+      "aws",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.7
+  },
+  {
+    "company": "Reliance Jio 167",
+    "role": "ML Engineer",
+    "required_skills": [
+      "dsa",
+      "java",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 43.2
+  },
+  {
+    "company": "Reliance Jio 168",
+    "role": "Backend Developer",
+    "required_skills": [
+      "python",
+      "java",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 37.1
+  },
+  {
+    "company": "EY 169",
+    "role": "Backend Developer",
+    "required_skills": [
+      "aws",
+      "java",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 21.1
+  },
+  {
+    "company": "Oracle 170",
+    "role": "Data Scientist",
+    "required_skills": [
+      "sql",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 13.4
+  },
+  {
+    "company": "Capgemini 171",
+    "role": "Data Scientist",
+    "required_skills": [
+      "system design",
+      "dsa",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 37.7
+  },
+  {
+    "company": "KPMG 172",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "ml",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 3.3
+  },
+  {
+    "company": "Reliance Jio 173",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "python",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 9.5
+  },
+  {
+    "company": "IBM 174",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "system design",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 16.5
+  },
+  {
+    "company": "Razorpay 175",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "ml",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 43.8
+  },
+  {
+    "company": "Capgemini 176",
+    "role": "Software Engineer",
+    "required_skills": [
+      "sql",
+      "ml",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 43.8
+  },
+  {
+    "company": "Freshworks 177",
+    "role": "Software Engineer",
+    "required_skills": [
+      "react",
+      "sql",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 18.7
+  },
+  {
+    "company": "Apple 178",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "python",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 34.6
+  },
+  {
+    "company": "KPMG 179",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "java",
+      "react",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 4.7
+  },
+  {
+    "company": "Adobe 180",
+    "role": "Software Engineer",
+    "required_skills": [
+      "ml",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 22.1
+  },
+  {
+    "company": "Adobe 181",
+    "role": "ML Engineer",
+    "required_skills": [
+      "sql",
+      "java",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 26.1
+  },
+  {
+    "company": "Google 182",
+    "role": "Backend Developer",
+    "required_skills": [
+      "aws",
+      "java",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 33.9
+  },
+  {
+    "company": "Microsoft 183",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "sql",
+      "aws",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 44.1
+  },
+  {
+    "company": "HCL 184",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 28.2
+  },
+  {
+    "company": "TCS 185",
+    "role": "Data Scientist",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 11.5
+  },
+  {
+    "company": "Tech Mahindra 186",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "java",
+      "node.js",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 15.3
+  },
+  {
+    "company": "Razorpay 187",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "node.js",
+      "python",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.8
+  },
+  {
+    "company": "Microsoft 188",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "dsa",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 26.3
+  },
+  {
+    "company": "Adobe 189",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "ml",
+      "aws",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 34.0
+  },
+  {
+    "company": "Accenture 190",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "react",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 34.7
+  },
+  {
+    "company": "Infosys 191",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "sql",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 11.5
+  },
+  {
+    "company": "Meta 192",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "system design",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 10.0
+  },
+  {
+    "company": "Tech Mahindra 193",
+    "role": "Software Engineer",
+    "required_skills": [
+      "dsa",
+      "node.js",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 44.5
+  },
+  {
+    "company": "Tech Mahindra 194",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "react",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 18.3
+  },
+  {
+    "company": "Infosys 195",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "sql",
+      "java",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 15.1
+  },
+  {
+    "company": "Wipro 196",
+    "role": "Data Scientist",
+    "required_skills": [
+      "python",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 22.0
+  },
+  {
+    "company": "Meta 197",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "sql",
+      "system design",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 4.6
+  },
+  {
+    "company": "Deloitte 198",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "python",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 37.9
+  },
+  {
+    "company": "Capgemini 199",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "system design",
+      "ml",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 17.4
+  },
+  {
+    "company": "Salesforce 200",
+    "role": "Data Scientist",
+    "required_skills": [
+      "docker",
+      "system design",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 14.0
+  },
+  {
+    "company": "Zoho 201",
+    "role": "Software Engineer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 19.9
+  },
+  {
+    "company": "Wipro 202",
+    "role": "Software Engineer",
+    "required_skills": [
+      "node.js",
+      "system design",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 6.1
+  },
+  {
+    "company": "Capgemini 203",
+    "role": "Software Engineer",
+    "required_skills": [
+      "aws",
+      "system design",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 14.3
+  },
+  {
+    "company": "Meta 204",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "java",
+      "aws",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 9.1
+  },
+  {
+    "company": "KPMG 205",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "node.js",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 42.2
+  },
+  {
+    "company": "Deloitte 206",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "sql",
+      "dsa",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 37.7
+  },
+  {
+    "company": "Swiggy 207",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "python",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 26.7
+  },
+  {
+    "company": "IBM 208",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "react",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 35.7
+  },
+  {
+    "company": "Amazon 209",
+    "role": "Backend Developer",
+    "required_skills": [
+      "dsa",
+      "python",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 9.9
+  },
+  {
+    "company": "Google 210",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "docker",
+      "java",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 42.1
+  },
+  {
+    "company": "Flipkart 211",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "java",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 26.3
+  },
+  {
+    "company": "Google 212",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "java",
+      "dsa",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 30.0
+  },
+  {
+    "company": "Tech Mahindra 213",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "aws",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 18.7
+  },
+  {
+    "company": "Accenture 214",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "java",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 24.0
+  },
+  {
+    "company": "KPMG 215",
+    "role": "Software Engineer",
+    "required_skills": [
+      "docker",
+      "react",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 37.1
+  },
+  {
+    "company": "HCL 216",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 29.0
+  },
+  {
+    "company": "Freshworks 217",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "dsa",
+      "react",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 32.3
+  },
+  {
+    "company": "EY 218",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "react",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 24.4
+  },
+  {
+    "company": "Razorpay 219",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 24.5
+  },
+  {
+    "company": "Infosys 220",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "docker",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 28.8
+  },
+  {
+    "company": "Zoho 221",
+    "role": "Data Scientist",
+    "required_skills": [
+      "react",
+      "system design",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 33.7
+  },
+  {
+    "company": "Reliance Jio 222",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 39.4
+  },
+  {
+    "company": "Swiggy 223",
+    "role": "Software Engineer",
+    "required_skills": [
+      "sql",
+      "python",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 32.1
+  },
+  {
+    "company": "TCS 224",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "java",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 41.3
+  },
+  {
+    "company": "KPMG 225",
+    "role": "Software Engineer",
+    "required_skills": [
+      "dsa",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 41.4
+  },
+  {
+    "company": "Cognizant 226",
+    "role": "Backend Developer",
+    "required_skills": [
+      "aws",
+      "java",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.7
+  },
+  {
+    "company": "Infosys 227",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "ml",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 19.4
+  },
+  {
+    "company": "Razorpay 228",
+    "role": "Software Engineer",
+    "required_skills": [
+      "system design",
+      "java",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 11.0
+  },
+  {
+    "company": "Swiggy 229",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 17.6
+  },
+  {
+    "company": "Accenture 230",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "aws",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 39.1
+  },
+  {
+    "company": "Apple 231",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "aws",
+      "sql",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 17.1
+  },
+  {
+    "company": "IBM 232",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 32.9
+  },
+  {
+    "company": "Flipkart 233",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "react",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 18.6
+  },
+  {
+    "company": "Reliance Jio 234",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "aws",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 19.1
+  },
+  {
+    "company": "Microsoft 235",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "java",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 40.9
+  },
+  {
+    "company": "Google 236",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "python",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 41.4
+  },
+  {
+    "company": "HCL 237",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "aws",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 17.9
+  },
+  {
+    "company": "Netflix 238",
+    "role": "Data Scientist",
+    "required_skills": [
+      "react",
+      "docker",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 8.9
+  },
+  {
+    "company": "IBM 239",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 7.9
+  },
+  {
+    "company": "Apple 240",
+    "role": "Data Scientist",
+    "required_skills": [
+      "python",
+      "dsa",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 41.8
+  },
+  {
+    "company": "Netflix 241",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "java",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 28.7
+  },
+  {
+    "company": "Flipkart 242",
+    "role": "ML Engineer",
+    "required_skills": [
+      "sql",
+      "aws",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 40.0
+  },
+  {
+    "company": "Wipro 243",
+    "role": "Backend Developer",
+    "required_skills": [
+      "python",
+      "node.js",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 6.9
+  },
+  {
+    "company": "Amazon 244",
+    "role": "ML Engineer",
+    "required_skills": [
+      "python",
+      "ml",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 42.8
+  },
+  {
+    "company": "Oracle 245",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "docker",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 21.2
+  },
+  {
+    "company": "Amazon 246",
+    "role": "ML Engineer",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 6.2
+  },
+  {
+    "company": "Meta 247",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "python",
+      "system design",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 33.5
+  },
+  {
+    "company": "KPMG 248",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "python",
+      "node.js",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 28.0
+  },
+  {
+    "company": "Salesforce 249",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "ml",
+      "docker",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 15.6
+  },
+  {
+    "company": "Freshworks 250",
+    "role": "Data Scientist",
+    "required_skills": [
+      "docker",
+      "dsa",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 8.0
+  },
+  {
+    "company": "Apple 251",
+    "role": "Software Engineer",
+    "required_skills": [
+      "docker",
+      "python",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 10.3
+  },
+  {
+    "company": "HCL 252",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "sql",
+      "node.js",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 34.4
+  },
+  {
+    "company": "Infosys 253",
+    "role": "Data Scientist",
+    "required_skills": [
+      "react",
+      "dsa",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 8.4
+  },
+  {
+    "company": "Reliance Jio 254",
+    "role": "Software Engineer",
+    "required_skills": [
+      "node.js",
+      "java",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 10.9
+  },
+  {
+    "company": "KPMG 255",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "java",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 28.5
+  },
+  {
+    "company": "Deloitte 256",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "system design",
+      "dsa",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 39.5
+  },
+  {
+    "company": "Amazon 257",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "java",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 34.1
+  },
+  {
+    "company": "Freshworks 258",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "dsa",
+      "ml",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 5.3
+  },
+  {
+    "company": "Salesforce 259",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "aws",
+      "system design",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 11.8
+  },
+  {
+    "company": "Google 260",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "react",
+      "python",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 32.7
+  },
+  {
+    "company": "Cognizant 261",
+    "role": "ML Engineer",
+    "required_skills": [
+      "react",
+      "node.js",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 21.8
+  },
+  {
+    "company": "Flipkart 262",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 16.9
+  },
+  {
+    "company": "Tech Mahindra 263",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "python",
+      "docker",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 19.4
+  },
+  {
+    "company": "Accenture 264",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "react",
+      "dsa",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 13.9
+  },
+  {
+    "company": "Paytm 265",
+    "role": "Software Engineer",
+    "required_skills": [
+      "java",
+      "sql",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 31.0
+  },
+  {
+    "company": "Zomato 266",
+    "role": "Software Engineer",
+    "required_skills": [
+      "ml",
+      "sql",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 25.0
+  },
+  {
+    "company": "Zomato 267",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "system design",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 44.2
+  },
+  {
+    "company": "Capgemini 268",
+    "role": "Data Scientist",
+    "required_skills": [
+      "java",
+      "sql",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 18.2
+  },
+  {
+    "company": "Apple 269",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "node.js",
+      "dsa",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 26.3
+  },
+  {
+    "company": "Wipro 270",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "system design",
+      "sql",
+      "dsa"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 41.8
+  },
+  {
+    "company": "Paytm 271",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "docker",
+      "sql",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 19.6
+  },
+  {
+    "company": "Accenture 272",
+    "role": "ML Engineer",
+    "required_skills": [
+      "node.js",
+      "react",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 36.9
+  },
+  {
+    "company": "Capgemini 273",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "java",
+      "sql",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 8.0
+  },
+  {
+    "company": "Paytm 274",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "node.js",
+      "aws",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 26.7
+  },
+  {
+    "company": "Meta 275",
+    "role": "Backend Developer",
+    "required_skills": [
+      "system design",
+      "docker",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 41.4
+  },
+  {
+    "company": "Cognizant 276",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "python",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 16.5
+  },
+  {
+    "company": "Oracle 277",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "docker",
+      "ml",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 28.3
+  },
+  {
+    "company": "KPMG 278",
+    "role": "Backend Developer",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 3.8
+  },
+  {
+    "company": "Wipro 279",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "dsa",
+      "docker",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.9
+  },
+  {
+    "company": "Netflix 280",
+    "role": "Data Scientist",
+    "required_skills": [
+      "ml",
+      "node.js",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 5.0
+  },
+  {
+    "company": "Infosys 281",
+    "role": "Software Engineer",
+    "required_skills": [
+      "docker",
+      "system design",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 33.1
+  },
+  {
+    "company": "Microsoft 282",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "docker",
+      "node.js",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 12.7
+  },
+  {
+    "company": "Oracle 283",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "python",
+      "system design",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 34.1
+  },
+  {
+    "company": "Microsoft 284",
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "system design",
+      "react",
+      "python"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 40.8
+  },
+  {
+    "company": "Tech Mahindra 285",
+    "role": "Backend Developer",
+    "required_skills": [
+      "node.js",
+      "aws",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 16.4
+  },
+  {
+    "company": "Swiggy 286",
+    "role": "Data Scientist",
+    "required_skills": [
+      "java",
+      "docker",
+      "react"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 30.1
+  },
+  {
+    "company": "EY 287",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "docker",
+      "python",
+      "aws"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 6,
+    "package_lpa": 6.4
+  },
+  {
+    "company": "Netflix 288",
+    "role": "Software Engineer",
+    "required_skills": [
+      "java",
+      "sql",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 4,
+    "package_lpa": 19.5
+  },
+  {
+    "company": "Cognizant 289",
+    "role": "Data Scientist",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 10,
+    "package_lpa": 12.9
+  },
+  {
+    "company": "Google 290",
+    "role": "ML Engineer",
+    "required_skills": [
+      "dsa",
+      "node.js",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 32.9
+  },
+  {
+    "company": "Wipro 291",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "aws",
+      "system design"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 3,
+    "package_lpa": 27.7
+  },
+  {
+    "company": "TCS 292",
+    "role": "Software Engineer",
+    "required_skills": [
+      "python",
+      "react",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 19.1
+  },
+  {
+    "company": "KPMG 293",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "java",
+      "system design",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 40.6
+  },
+  {
+    "company": "EY 294",
+    "role": "Frontend Developer",
+    "required_skills": [
+      "sql",
+      "python",
+      "ml"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Freshworks 295",
+    "role": "Backend Developer",
+    "required_skills": [
+      "sql",
+      "dsa",
+      "docker"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 22.9
+  },
+  {
+    "company": "Reliance Jio 296",
+    "role": "ML Engineer",
+    "required_skills": [
+      "docker",
+      "dsa",
+      "node.js"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 7,
+    "package_lpa": 12.3
+  },
+  {
+    "company": "HCL 297",
+    "role": "ML Engineer",
+    "required_skills": [
+      "aws",
+      "ml",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 8,
+    "package_lpa": 43.0
+  },
+  {
+    "company": "HCL 298",
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "react",
+      "sql",
+      "java"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 5,
+    "package_lpa": 41.1
+  },
+  {
+    "company": "KPMG 299",
+    "role": "Data Scientist",
+    "required_skills": [
+      "dsa",
+      "aws",
+      "sql"
+    ],
+    "eligible_branches": [
+      "cse",
+      "it"
+    ],
+    "difficulty": 9,
+    "package_lpa": 7.9
+  },
+  {
+    "company": "L&T Heavy Engineering 0",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.8
+  },
+  {
+    "company": "Bajaj Auto 1",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 12.1
+  },
+  {
+    "company": "Bosch 2",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 35.8
+  },
+  {
+    "company": "Tata Steel 3",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 36.0
+  },
+  {
+    "company": "Bajaj Auto 4",
+    "role": "Design Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 5.7
+  },
+  {
+    "company": "Tata Steel 5",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 25.6
+  },
+  {
+    "company": "Mahindra 6",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 18.5
+  },
+  {
+    "company": "Hero MotoCorp 7",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 36.5
+  },
+  {
+    "company": "Ashok Leyland 8",
+    "role": "Design Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 35.9
+  },
+  {
+    "company": "ISRO 9",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 32.9
+  },
+  {
+    "company": "Ashok Leyland 10",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 28.0
+  },
+  {
+    "company": "BHEL 11",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 18.2
+  },
+  {
+    "company": "Tata Motors 12",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 32.1
+  },
+  {
+    "company": "Hero MotoCorp 13",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 12.4
+  },
+  {
+    "company": "Bosch 14",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 11.2
+  },
+  {
+    "company": "Tata Steel 15",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 25.0
+  },
+  {
+    "company": "DRDO 16",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "thermodynamics",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 29.1
+  },
+  {
+    "company": "L&T Heavy Engineering 17",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 16.7
+  },
+  {
+    "company": "Ashok Leyland 18",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 3.5
+  },
+  {
+    "company": "Tata Steel 19",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "solidworks",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 3.2
+  },
+  {
+    "company": "JSW Steel 20",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 34.7
+  },
+  {
+    "company": "Bajaj Auto 21",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 11.0
+  },
+  {
+    "company": "BHEL 22",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 17.9
+  },
+  {
+    "company": "ISRO 23",
+    "role": "Production Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 28.5
+  },
+  {
+    "company": "Tata Motors 24",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 26.8
+  },
+  {
+    "company": "L&T Heavy Engineering 25",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 3.8
+  },
+  {
+    "company": "Hero MotoCorp 26",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 6.9
+  },
+  {
+    "company": "Tata Motors 27",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 30.5
+  },
+  {
+    "company": "JSW Steel 28",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 34.8
+  },
+  {
+    "company": "Hero MotoCorp 29",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 33.3
+  },
+  {
+    "company": "JSW Steel 30",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 24.5
+  },
+  {
+    "company": "JSW Steel 31",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 44.2
+  },
+  {
+    "company": "Bosch 32",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 18.6
+  },
+  {
+    "company": "Tata Steel 33",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.3
+  },
+  {
+    "company": "Bajaj Auto 34",
+    "role": "Design Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 11.5
+  },
+  {
+    "company": "Hero MotoCorp 35",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "manufacturing",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 21.3
+  },
+  {
+    "company": "Tata Steel 36",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 3.4
+  },
+  {
+    "company": "L&T Heavy Engineering 37",
+    "role": "Design Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 39.4
+  },
+  {
+    "company": "Tata Steel 38",
+    "role": "Design Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 39.6
+  },
+  {
+    "company": "Bajaj Auto 39",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 8.6
+  },
+  {
+    "company": "JSW Steel 40",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 39.8
+  },
+  {
+    "company": "Ashok Leyland 41",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 44.9
+  },
+  {
+    "company": "Hero MotoCorp 42",
+    "role": "Design Engineer",
+    "required_skills": [
+      "ansys",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 17.5
+  },
+  {
+    "company": "Ashok Leyland 43",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "thermodynamics",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 31.3
+  },
+  {
+    "company": "Bajaj Auto 44",
+    "role": "Design Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 27.6
+  },
+  {
+    "company": "BHEL 45",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 38.4
+  },
+  {
+    "company": "Mahindra 46",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 18.8
+  },
+  {
+    "company": "Bajaj Auto 47",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "ansys",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 37.8
+  },
+  {
+    "company": "L&T Heavy Engineering 48",
+    "role": "Design Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 17.8
+  },
+  {
+    "company": "BHEL 49",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "manufacturing",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 9.7
+  },
+  {
+    "company": "Ashok Leyland 50",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 8,
+    "package_lpa": 11.4
+  },
+  {
+    "company": "L&T Heavy Engineering 51",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.7
+  },
+  {
+    "company": "ISRO 52",
+    "role": "Production Engineer",
+    "required_skills": [
+      "ansys",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 29.7
+  },
+  {
+    "company": "JSW Steel 53",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 38.1
+  },
+  {
+    "company": "DRDO 54",
+    "role": "Production Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.6
+  },
+  {
+    "company": "DRDO 55",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 40.9
+  },
+  {
+    "company": "Hero MotoCorp 56",
+    "role": "Production Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 26.3
+  },
+  {
+    "company": "Tata Motors 57",
+    "role": "Production Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 41.1
+  },
+  {
+    "company": "Bajaj Auto 58",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 14.5
+  },
+  {
+    "company": "Hero MotoCorp 59",
+    "role": "Design Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 9.0
+  },
+  {
+    "company": "Mahindra 60",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 26.2
+  },
+  {
+    "company": "Tata Steel 61",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 20.8
+  },
+  {
+    "company": "JSW Steel 62",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 10.7
+  },
+  {
+    "company": "Bajaj Auto 63",
+    "role": "Design Engineer",
+    "required_skills": [
+      "manufacturing",
+      "solidworks",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 15.3
+  },
+  {
+    "company": "JSW Steel 64",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 9.0
+  },
+  {
+    "company": "DRDO 65",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 38.8
+  },
+  {
+    "company": "ISRO 66",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 10.4
+  },
+  {
+    "company": "Tata Motors 67",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 11.3
+  },
+  {
+    "company": "JSW Steel 68",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 26.5
+  },
+  {
+    "company": "ISRO 69",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 29.9
+  },
+  {
+    "company": "Ashok Leyland 70",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 36.4
+  },
+  {
+    "company": "L&T Heavy Engineering 71",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 26.0
+  },
+  {
+    "company": "JSW Steel 72",
+    "role": "Design Engineer",
+    "required_skills": [
+      "ansys",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 22.1
+  },
+  {
+    "company": "BHEL 73",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 31.6
+  },
+  {
+    "company": "Tata Motors 74",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 16.6
+  },
+  {
+    "company": "Bajaj Auto 75",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 14.3
+  },
+  {
+    "company": "Mahindra 76",
+    "role": "Production Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 3.2
+  },
+  {
+    "company": "BHEL 77",
+    "role": "Production Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "manufacturing",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 23.0
+  },
+  {
+    "company": "Mahindra 78",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "cad",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 22.7
+  },
+  {
+    "company": "Hero MotoCorp 79",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 10.0
+  },
+  {
+    "company": "Tata Motors 80",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 37.4
+  },
+  {
+    "company": "L&T Heavy Engineering 81",
+    "role": "Design Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 17.3
+  },
+  {
+    "company": "L&T Heavy Engineering 82",
+    "role": "Production Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 4.1
+  },
+  {
+    "company": "Tata Steel 83",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 29.1
+  },
+  {
+    "company": "Mahindra 84",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 24.6
+  },
+  {
+    "company": "L&T Heavy Engineering 85",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 15.8
+  },
+  {
+    "company": "BHEL 86",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.3
+  },
+  {
+    "company": "BHEL 87",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "thermodynamics",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 16.2
+  },
+  {
+    "company": "Ashok Leyland 88",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 11.4
+  },
+  {
+    "company": "JSW Steel 89",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 41.2
+  },
+  {
+    "company": "Hero MotoCorp 90",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "thermodynamics",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 22.1
+  },
+  {
+    "company": "Tata Steel 91",
+    "role": "Design Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "manufacturing",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 41.7
+  },
+  {
+    "company": "JSW Steel 92",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "ansys",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 31.3
+  },
+  {
+    "company": "DRDO 93",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 26.8
+  },
+  {
+    "company": "Bajaj Auto 94",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "ansys",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 40.5
+  },
+  {
+    "company": "DRDO 95",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.8
+  },
+  {
+    "company": "Ashok Leyland 96",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "ansys",
+      "cad",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 9.3
+  },
+  {
+    "company": "Bajaj Auto 97",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "cad",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 18.8
+  },
+  {
+    "company": "L&T Heavy Engineering 98",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 41.9
+  },
+  {
+    "company": "L&T Heavy Engineering 99",
+    "role": "Design Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 33.8
+  },
+  {
+    "company": "Bajaj Auto 100",
+    "role": "Design Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 28.8
+  },
+  {
+    "company": "Ashok Leyland 101",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 38.9
+  },
+  {
+    "company": "ISRO 102",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "thermodynamics",
+      "manufacturing",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 14.8
+  },
+  {
+    "company": "Bajaj Auto 103",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 9.3
+  },
+  {
+    "company": "Mahindra 104",
+    "role": "Design Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 40.6
+  },
+  {
+    "company": "Bajaj Auto 105",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 23.9
+  },
+  {
+    "company": "L&T Heavy Engineering 106",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 16.0
+  },
+  {
+    "company": "DRDO 107",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 7,
+    "package_lpa": 20.2
+  },
+  {
+    "company": "ISRO 108",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 40.4
+  },
+  {
+    "company": "BHEL 109",
+    "role": "Production Engineer",
+    "required_skills": [
+      "cad",
+      "ansys",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 7.6
+  },
+  {
+    "company": "Mahindra 110",
+    "role": "Design Engineer",
+    "required_skills": [
+      "solidworks",
+      "thermodynamics",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 26.1
+  },
+  {
+    "company": "DRDO 111",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 5,
+    "package_lpa": 24.3
+  },
+  {
+    "company": "Bosch 112",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "manufacturing",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 10,
+    "package_lpa": 33.3
+  },
+  {
+    "company": "JSW Steel 113",
+    "role": "Production Engineer",
+    "required_skills": [
+      "solidworks",
+      "ansys",
+      "manufacturing"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 28.2
+  },
+  {
+    "company": "Bajaj Auto 114",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "solidworks",
+      "manufacturing",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 9,
+    "package_lpa": 42.3
+  },
+  {
+    "company": "Ashok Leyland 115",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "solidworks",
+      "cad",
+      "ansys"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 28.7
+  },
+  {
+    "company": "DRDO 116",
+    "role": "Maintenance Engineer",
+    "required_skills": [
+      "manufacturing",
+      "cad",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 4,
+    "package_lpa": 35.0
+  },
+  {
+    "company": "ISRO 117",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "cad",
+      "solidworks",
+      "thermodynamics"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 17.2
+  },
+  {
+    "company": "Bajaj Auto 118",
+    "role": "Quality Engineer",
+    "required_skills": [
+      "ansys",
+      "manufacturing",
+      "cad"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 3,
+    "package_lpa": 27.3
+  },
+  {
+    "company": "DRDO 119",
+    "role": "CAD Engineer",
+    "required_skills": [
+      "manufacturing",
+      "ansys",
+      "solidworks"
+    ],
+    "eligible_branches": [
+      "mech"
+    ],
+    "difficulty": 6,
+    "package_lpa": 29.7
+  },
+  {
+    "company": "Shapoorji Pallonji 0",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "surveying",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 32.9
+  },
+  {
+    "company": "Godrej Construction 1",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 12.3
+  },
+  {
+    "company": "DLF 2",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "project management",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 18.5
+  },
+  {
+    "company": "Adani Infrastructure 3",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 18.1
+  },
+  {
+    "company": "Adani Infrastructure 4",
+    "role": "Construction Manager",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 19.1
+  },
+  {
+    "company": "DLF 5",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 29.2
+  },
+  {
+    "company": "L&T Construction 6",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 44.4
+  },
+  {
+    "company": "GMR Group 7",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 14.7
+  },
+  {
+    "company": "Shapoorji Pallonji 8",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 42.2
+  },
+  {
+    "company": "Afcons Infrastructure 9",
+    "role": "Project Engineer",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 37.8
+  },
+  {
+    "company": "L&T Construction 10",
+    "role": "Construction Manager",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 31.4
+  },
+  {
+    "company": "Shapoorji Pallonji 11",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "surveying",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 25.0
+  },
+  {
+    "company": "GMR Group 12",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 9.6
+  },
+  {
+    "company": "GMR Group 13",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 39.3
+  },
+  {
+    "company": "Afcons Infrastructure 14",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 4.0
+  },
+  {
+    "company": "GMR Group 15",
+    "role": "Site Engineer",
+    "required_skills": [
+      "etabs",
+      "project management",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 41.4
+  },
+  {
+    "company": "Godrej Construction 16",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 9.2
+  },
+  {
+    "company": "Godrej Construction 17",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 39.1
+  },
+  {
+    "company": "DLF 18",
+    "role": "Construction Manager",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 44.2
+  },
+  {
+    "company": "DLF 19",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.7
+  },
+  {
+    "company": "Godrej Construction 20",
+    "role": "Construction Manager",
+    "required_skills": [
+      "project management",
+      "etabs",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 9.9
+  },
+  {
+    "company": "DLF 21",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 7.3
+  },
+  {
+    "company": "Shapoorji Pallonji 22",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 41.0
+  },
+  {
+    "company": "Godrej Construction 23",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 5.3
+  },
+  {
+    "company": "Simplex Infrastructure 24",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 42.7
+  },
+  {
+    "company": "Simplex Infrastructure 25",
+    "role": "Project Engineer",
+    "required_skills": [
+      "autocad",
+      "surveying",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 12.0
+  },
+  {
+    "company": "Afcons Infrastructure 26",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "autocad",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 15.2
+  },
+  {
+    "company": "Shapoorji Pallonji 27",
+    "role": "Site Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 4.9
+  },
+  {
+    "company": "GMR Group 28",
+    "role": "Site Engineer",
+    "required_skills": [
+      "autocad",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 36.9
+  },
+  {
+    "company": "DLF 29",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 43.0
+  },
+  {
+    "company": "Adani Infrastructure 30",
+    "role": "Project Engineer",
+    "required_skills": [
+      "project management",
+      "surveying",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 6.8
+  },
+  {
+    "company": "Shapoorji Pallonji 31",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 35.2
+  },
+  {
+    "company": "Shapoorji Pallonji 32",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 12.9
+  },
+  {
+    "company": "DLF 33",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "project management",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 6.1
+  },
+  {
+    "company": "Godrej Construction 34",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "NBCC 35",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 43.1
+  },
+  {
+    "company": "Simplex Infrastructure 36",
+    "role": "Construction Manager",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 27.7
+  },
+  {
+    "company": "Godrej Construction 37",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 44.4
+  },
+  {
+    "company": "Afcons Infrastructure 38",
+    "role": "Construction Manager",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 20.2
+  },
+  {
+    "company": "DLF 39",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 44.4
+  },
+  {
+    "company": "GMR Group 40",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 28.5
+  },
+  {
+    "company": "Afcons Infrastructure 41",
+    "role": "Construction Manager",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 40.5
+  },
+  {
+    "company": "Shapoorji Pallonji 42",
+    "role": "Construction Manager",
+    "required_skills": [
+      "autocad",
+      "project management",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 41.6
+  },
+  {
+    "company": "GMR Group 43",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 13.6
+  },
+  {
+    "company": "Adani Infrastructure 44",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 39.0
+  },
+  {
+    "company": "L&T Construction 45",
+    "role": "Site Engineer",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "GMR Group 46",
+    "role": "Construction Manager",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 9.4
+  },
+  {
+    "company": "Godrej Construction 47",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 33.2
+  },
+  {
+    "company": "Adani Infrastructure 48",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 6.6
+  },
+  {
+    "company": "Afcons Infrastructure 49",
+    "role": "Construction Manager",
+    "required_skills": [
+      "autocad",
+      "surveying",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 17.0
+  },
+  {
+    "company": "Shapoorji Pallonji 50",
+    "role": "Site Engineer",
+    "required_skills": [
+      "project management",
+      "etabs",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 37.1
+  },
+  {
+    "company": "DLF 51",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 37.0
+  },
+  {
+    "company": "Adani Infrastructure 52",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 36.6
+  },
+  {
+    "company": "NBCC 53",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 39.7
+  },
+  {
+    "company": "Shapoorji Pallonji 54",
+    "role": "Construction Manager",
+    "required_skills": [
+      "autocad",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 6.9
+  },
+  {
+    "company": "Simplex Infrastructure 55",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "surveying",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 9.5
+  },
+  {
+    "company": "L&T Construction 56",
+    "role": "Project Engineer",
+    "required_skills": [
+      "project management",
+      "autocad",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 5.3
+  },
+  {
+    "company": "L&T Construction 57",
+    "role": "Site Engineer",
+    "required_skills": [
+      "project management",
+      "autocad",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 10,
+    "package_lpa": 38.2
+  },
+  {
+    "company": "DLF 58",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 24.5
+  },
+  {
+    "company": "Afcons Infrastructure 59",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.6
+  },
+  {
+    "company": "Godrej Construction 60",
+    "role": "Construction Manager",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 45.0
+  },
+  {
+    "company": "Godrej Construction 61",
+    "role": "Project Engineer",
+    "required_skills": [
+      "project management",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 32.1
+  },
+  {
+    "company": "L&T Construction 62",
+    "role": "Construction Manager",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 43.0
+  },
+  {
+    "company": "Simplex Infrastructure 63",
+    "role": "Site Engineer",
+    "required_skills": [
+      "project management",
+      "staad pro",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 41.3
+  },
+  {
+    "company": "L&T Construction 64",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 30.7
+  },
+  {
+    "company": "DLF 65",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 7.0
+  },
+  {
+    "company": "Shapoorji Pallonji 66",
+    "role": "Project Engineer",
+    "required_skills": [
+      "project management",
+      "autocad",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 20.8
+  },
+  {
+    "company": "GMR Group 67",
+    "role": "Construction Manager",
+    "required_skills": [
+      "project management",
+      "staad pro",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 9.3
+  },
+  {
+    "company": "GMR Group 68",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 19.0
+  },
+  {
+    "company": "DLF 69",
+    "role": "Project Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 44.5
+  },
+  {
+    "company": "Afcons Infrastructure 70",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 8.6
+  },
+  {
+    "company": "Shapoorji Pallonji 71",
+    "role": "Construction Manager",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 9,
+    "package_lpa": 26.1
+  },
+  {
+    "company": "Adani Infrastructure 72",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 15.0
+  },
+  {
+    "company": "Simplex Infrastructure 73",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 8.1
+  },
+  {
+    "company": "Godrej Construction 74",
+    "role": "Site Engineer",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 36.1
+  },
+  {
+    "company": "Simplex Infrastructure 75",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.5
+  },
+  {
+    "company": "Godrej Construction 76",
+    "role": "Construction Manager",
+    "required_skills": [
+      "staad pro",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 13.8
+  },
+  {
+    "company": "Afcons Infrastructure 77",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 14.1
+  },
+  {
+    "company": "NBCC 78",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 8.0
+  },
+  {
+    "company": "L&T Construction 79",
+    "role": "Project Engineer",
+    "required_skills": [
+      "autocad",
+      "project management",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "Godrej Construction 80",
+    "role": "Project Engineer",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.3
+  },
+  {
+    "company": "Shapoorji Pallonji 81",
+    "role": "Site Engineer",
+    "required_skills": [
+      "etabs",
+      "surveying",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 5.3
+  },
+  {
+    "company": "GMR Group 82",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "project management",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 19.3
+  },
+  {
+    "company": "NBCC 83",
+    "role": "Project Engineer",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 18.0
+  },
+  {
+    "company": "Shapoorji Pallonji 84",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "project management",
+      "etabs",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 18.0
+  },
+  {
+    "company": "Simplex Infrastructure 85",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "autocad",
+      "project management",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 4,
+    "package_lpa": 27.8
+  },
+  {
+    "company": "DLF 86",
+    "role": "Site Engineer",
+    "required_skills": [
+      "project management",
+      "staad pro",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 8,
+    "package_lpa": 40.5
+  },
+  {
+    "company": "Simplex Infrastructure 87",
+    "role": "Site Engineer",
+    "required_skills": [
+      "autocad",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "Simplex Infrastructure 88",
+    "role": "Site Engineer",
+    "required_skills": [
+      "staad pro",
+      "autocad",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 27.2
+  },
+  {
+    "company": "Shapoorji Pallonji 89",
+    "role": "Construction Manager",
+    "required_skills": [
+      "surveying",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 7,
+    "package_lpa": 31.4
+  },
+  {
+    "company": "GMR Group 90",
+    "role": "Project Engineer",
+    "required_skills": [
+      "surveying",
+      "staad pro",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Adani Infrastructure 91",
+    "role": "Site Engineer",
+    "required_skills": [
+      "etabs",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.8
+  },
+  {
+    "company": "Simplex Infrastructure 92",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "etabs",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 28.8
+  },
+  {
+    "company": "Afcons Infrastructure 93",
+    "role": "Construction Manager",
+    "required_skills": [
+      "project management",
+      "staad pro",
+      "surveying"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.9
+  },
+  {
+    "company": "Godrej Construction 94",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "etabs"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 29.1
+  },
+  {
+    "company": "Godrej Construction 95",
+    "role": "Site Engineer",
+    "required_skills": [
+      "surveying",
+      "autocad",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 4.9
+  },
+  {
+    "company": "NBCC 96",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "autocad",
+      "staad pro",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 6,
+    "package_lpa": 12.9
+  },
+  {
+    "company": "Simplex Infrastructure 97",
+    "role": "Construction Manager",
+    "required_skills": [
+      "project management",
+      "surveying",
+      "staad pro"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 5.2
+  },
+  {
+    "company": "GMR Group 98",
+    "role": "Structural Engineer",
+    "required_skills": [
+      "staad pro",
+      "etabs",
+      "project management"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 5,
+    "package_lpa": 39.0
+  },
+  {
+    "company": "Adani Infrastructure 99",
+    "role": "Construction Manager",
+    "required_skills": [
+      "etabs",
+      "project management",
+      "autocad"
+    ],
+    "eligible_branches": [
+      "civil"
+    ],
+    "difficulty": 3,
+    "package_lpa": 23.5
+  },
+  {
+    "company": "Tata Power 0",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 26.7
+  },
+  {
+    "company": "Tata Power 1",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 15.5
+  },
+  {
+    "company": "ABB 2",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "plc",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 31.7
+  },
+  {
+    "company": "GE Power 3",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "circuit design",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 32.9
+  },
+  {
+    "company": "Adani Power 4",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.7
+  },
+  {
+    "company": "Power Grid 5",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "plc",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 7.0
+  },
+  {
+    "company": "GE Power 6",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 9.6
+  },
+  {
+    "company": "ABB 7",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 40.4
+  },
+  {
+    "company": "GE Power 8",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "control systems",
+      "plc",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 20.8
+  },
+  {
+    "company": "Bharat Electronics 9",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 39.5
+  },
+  {
+    "company": "Bharat Electronics 10",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 15.6
+  },
+  {
+    "company": "Adani Power 11",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 36.7
+  },
+  {
+    "company": "NTPC 12",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "plc",
+      "control systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 16.8
+  },
+  {
+    "company": "GE Power 13",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 39.8
+  },
+  {
+    "company": "Tata Power 14",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 23.0
+  },
+  {
+    "company": "Power Grid 15",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 17.1
+  },
+  {
+    "company": "GE Power 16",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "matlab",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 44.1
+  },
+  {
+    "company": "Siemens 17",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 40.4
+  },
+  {
+    "company": "Tata Power 18",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "matlab",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 5.8
+  },
+  {
+    "company": "GE Power 19",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 30.0
+  },
+  {
+    "company": "Havells 20",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "circuit design",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 28.0
+  },
+  {
+    "company": "Havells 21",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "control systems",
+      "plc",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 28.9
+  },
+  {
+    "company": "Havells 22",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.4
+  },
+  {
+    "company": "Havells 23",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 36.3
+  },
+  {
+    "company": "Siemens 24",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "control systems",
+      "circuit design",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 29.9
+  },
+  {
+    "company": "ABB 25",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "circuit design",
+      "plc",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 9.2
+  },
+  {
+    "company": "Schneider Electric 26",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 23.4
+  },
+  {
+    "company": "Power Grid 27",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 43.1
+  },
+  {
+    "company": "Havells 28",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 5.8
+  },
+  {
+    "company": "GE Power 29",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "plc",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 21.0
+  },
+  {
+    "company": "Power Grid 30",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 31.3
+  },
+  {
+    "company": "Bharat Electronics 31",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "control systems",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.1
+  },
+  {
+    "company": "Adani Power 32",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 13.7
+  },
+  {
+    "company": "Tata Power 33",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "matlab",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 27.6
+  },
+  {
+    "company": "NTPC 34",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "circuit design",
+      "plc",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 23.1
+  },
+  {
+    "company": "Tata Power 35",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "circuit design",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 33.8
+  },
+  {
+    "company": "Tata Power 36",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "circuit design",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 38.5
+  },
+  {
+    "company": "GE Power 37",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 38.8
+  },
+  {
+    "company": "Schneider Electric 38",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 13.1
+  },
+  {
+    "company": "Bharat Electronics 39",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "plc",
+      "circuit design",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 15.5
+  },
+  {
+    "company": "Power Grid 40",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "matlab",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 40.5
+  },
+  {
+    "company": "Siemens 41",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 8.7
+  },
+  {
+    "company": "GE Power 42",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 43.7
+  },
+  {
+    "company": "Schneider Electric 43",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "circuit design",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 25.2
+  },
+  {
+    "company": "Siemens 44",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "circuit design",
+      "control systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 21.4
+  },
+  {
+    "company": "Siemens 45",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 7.3
+  },
+  {
+    "company": "GE Power 46",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "circuit design",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 8.9
+  },
+  {
+    "company": "Schneider Electric 47",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "circuit design",
+      "power systems",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 18.1
+  },
+  {
+    "company": "GE Power 48",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "power systems",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 6.2
+  },
+  {
+    "company": "Power Grid 49",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "matlab",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 34.8
+  },
+  {
+    "company": "Adani Power 50",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 7.7
+  },
+  {
+    "company": "Bharat Electronics 51",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 36.8
+  },
+  {
+    "company": "GE Power 52",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 11.5
+  },
+  {
+    "company": "Havells 53",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 8.1
+  },
+  {
+    "company": "Tata Power 54",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "plc",
+      "control systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Siemens 55",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 8.2
+  },
+  {
+    "company": "NTPC 56",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 35.5
+  },
+  {
+    "company": "Schneider Electric 57",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 27.2
+  },
+  {
+    "company": "Bharat Electronics 58",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 34.4
+  },
+  {
+    "company": "Havells 59",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 20.0
+  },
+  {
+    "company": "NTPC 60",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 40.2
+  },
+  {
+    "company": "Power Grid 61",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 25.0
+  },
+  {
+    "company": "Power Grid 62",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 4.2
+  },
+  {
+    "company": "NTPC 63",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "matlab",
+      "plc",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 11.4
+  },
+  {
+    "company": "Bharat Electronics 64",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 43.7
+  },
+  {
+    "company": "Tata Power 65",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "plc",
+      "circuit design",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 26.1
+  },
+  {
+    "company": "Havells 66",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "circuit design",
+      "matlab",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 35.2
+  },
+  {
+    "company": "Tata Power 67",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 4.8
+  },
+  {
+    "company": "Power Grid 68",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 36.0
+  },
+  {
+    "company": "NTPC 69",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "control systems",
+      "power systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 5.9
+  },
+  {
+    "company": "GE Power 70",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "circuit design",
+      "matlab",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 38.7
+  },
+  {
+    "company": "Bharat Electronics 71",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 41.8
+  },
+  {
+    "company": "NTPC 72",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 37.6
+  },
+  {
+    "company": "Power Grid 73",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "circuit design",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 8,
+    "package_lpa": 43.9
+  },
+  {
+    "company": "Adani Power 74",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "power systems",
+      "control systems",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 4.7
+  },
+  {
+    "company": "ABB 75",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "circuit design",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 43.7
+  },
+  {
+    "company": "Siemens 76",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "control systems",
+      "power systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 15.0
+  },
+  {
+    "company": "GE Power 77",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "plc",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 28.3
+  },
+  {
+    "company": "Bharat Electronics 78",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "power systems",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 6,
+    "package_lpa": 6.0
+  },
+  {
+    "company": "Havells 79",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "control systems",
+      "matlab",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 9,
+    "package_lpa": 33.5
+  },
+  {
+    "company": "Siemens 80",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 20.6
+  },
+  {
+    "company": "Adani Power 81",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "plc",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 27.0
+  },
+  {
+    "company": "Havells 82",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "plc",
+      "control systems",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 10,
+    "package_lpa": 14.0
+  },
+  {
+    "company": "Siemens 83",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "circuit design",
+      "matlab"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 20.1
+  },
+  {
+    "company": "NTPC 84",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 5,
+    "package_lpa": 18.9
+  },
+  {
+    "company": "Schneider Electric 85",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "matlab",
+      "circuit design",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 35.8
+  },
+  {
+    "company": "ABB 86",
+    "role": "Power Systems Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "control systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 21.1
+  },
+  {
+    "company": "Power Grid 87",
+    "role": "Instrumentation Engineer",
+    "required_skills": [
+      "power systems",
+      "matlab",
+      "circuit design"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 7,
+    "package_lpa": 17.0
+  },
+  {
+    "company": "GE Power 88",
+    "role": "Control Systems Engineer",
+    "required_skills": [
+      "circuit design",
+      "power systems",
+      "plc"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 3,
+    "package_lpa": 4.8
+  },
+  {
+    "company": "Siemens 89",
+    "role": "Electrical Engineer",
+    "required_skills": [
+      "plc",
+      "circuit design",
+      "power systems"
+    ],
+    "eligible_branches": [
+      "eee"
+    ],
+    "difficulty": 4,
+    "package_lpa": 26.8
+  },
+  {
+    "company": "Nvidia 0",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 10.2
+  },
+  {
+    "company": "Intel 1",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 11.8
+  },
+  {
+    "company": "LG Electronics 2",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "verilog",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 38.3
+  },
+  {
+    "company": "Samsung Electronics 3",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 44.5
+  },
+  {
+    "company": "Nvidia 4",
+    "role": "Network Engineer",
+    "required_skills": [
+      "embedded c",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 16.7
+  },
+  {
+    "company": "Texas Instruments 5",
+    "role": "Network Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 19.7
+  },
+  {
+    "company": "Samsung Electronics 6",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 12.5
+  },
+  {
+    "company": "MediaTek 7",
+    "role": "Network Engineer",
+    "required_skills": [
+      "verilog",
+      "signal processing",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.9
+  },
+  {
+    "company": "LG Electronics 8",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "signal processing",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 36.7
+  },
+  {
+    "company": "Intel 9",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 18.8
+  },
+  {
+    "company": "Qualcomm 10",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 17.3
+  },
+  {
+    "company": "Samsung Electronics 11",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 37.6
+  },
+  {
+    "company": "Intel 12",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "pcb design",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 6.9
+  },
+  {
+    "company": "Samsung Electronics 13",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "signal processing",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 13.7
+  },
+  {
+    "company": "Samsung Electronics 14",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 25.7
+  },
+  {
+    "company": "Qualcomm 15",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 26.5
+  },
+  {
+    "company": "MediaTek 16",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "signal processing",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 22.9
+  },
+  {
+    "company": "Intel 17",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 28.0
+  },
+  {
+    "company": "Samsung Electronics 18",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "embedded c",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 44.1
+  },
+  {
+    "company": "Micron 19",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 26.4
+  },
+  {
+    "company": "Texas Instruments 20",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 28.1
+  },
+  {
+    "company": "Qualcomm 21",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "MediaTek 22",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 16.0
+  },
+  {
+    "company": "LG Electronics 23",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 34.3
+  },
+  {
+    "company": "Nvidia 24",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "verilog",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 11.1
+  },
+  {
+    "company": "Micron 25",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 22.7
+  },
+  {
+    "company": "Qualcomm 26",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "verilog",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 10.6
+  },
+  {
+    "company": "Qualcomm 27",
+    "role": "Network Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 22.4
+  },
+  {
+    "company": "Micron 28",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "embedded c",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 37.2
+  },
+  {
+    "company": "Samsung Electronics 29",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "vlsi",
+      "signal processing",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 23.5
+  },
+  {
+    "company": "MediaTek 30",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 44.4
+  },
+  {
+    "company": "Micron 31",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 44.5
+  },
+  {
+    "company": "Broadcom 32",
+    "role": "Network Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 39.2
+  },
+  {
+    "company": "Qualcomm 33",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 38.0
+  },
+  {
+    "company": "LG Electronics 34",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.2
+  },
+  {
+    "company": "Nvidia 35",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "verilog",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 4.1
+  },
+  {
+    "company": "Nvidia 36",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "embedded c",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 40.2
+  },
+  {
+    "company": "MediaTek 37",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 11.6
+  },
+  {
+    "company": "Broadcom 38",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 39.6
+  },
+  {
+    "company": "Samsung Electronics 39",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 3.1
+  },
+  {
+    "company": "Samsung Electronics 40",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 42.1
+  },
+  {
+    "company": "LG Electronics 41",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "pcb design",
+      "signal processing",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 23.1
+  },
+  {
+    "company": "Samsung Electronics 42",
+    "role": "Network Engineer",
+    "required_skills": [
+      "verilog",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 27.9
+  },
+  {
+    "company": "Intel 43",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 21.4
+  },
+  {
+    "company": "Texas Instruments 44",
+    "role": "Network Engineer",
+    "required_skills": [
+      "embedded c",
+      "verilog",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 41.0
+  },
+  {
+    "company": "Intel 45",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 9.4
+  },
+  {
+    "company": "Samsung Electronics 46",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "embedded c",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 29.4
+  },
+  {
+    "company": "Broadcom 47",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 18.3
+  },
+  {
+    "company": "Samsung Electronics 48",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "pcb design",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 19.5
+  },
+  {
+    "company": "Micron 49",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "signal processing",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 14.7
+  },
+  {
+    "company": "Qualcomm 50",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "embedded c",
+      "verilog",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 35.8
+  },
+  {
+    "company": "Qualcomm 51",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 43.6
+  },
+  {
+    "company": "Nvidia 52",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 36.5
+  },
+  {
+    "company": "Samsung Electronics 53",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 30.5
+  },
+  {
+    "company": "LG Electronics 54",
+    "role": "Network Engineer",
+    "required_skills": [
+      "signal processing",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 33.7
+  },
+  {
+    "company": "MediaTek 55",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "vlsi",
+      "pcb design",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 21.4
+  },
+  {
+    "company": "Qualcomm 56",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "vlsi",
+      "embedded c",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 41.4
+  },
+  {
+    "company": "Samsung Electronics 57",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "signal processing",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 10.1
+  },
+  {
+    "company": "Intel 58",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 33.6
+  },
+  {
+    "company": "Broadcom 59",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "signal processing",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 14.1
+  },
+  {
+    "company": "Qualcomm 60",
+    "role": "Network Engineer",
+    "required_skills": [
+      "vlsi",
+      "signal processing",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 14.1
+  },
+  {
+    "company": "MediaTek 61",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "vlsi",
+      "verilog",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 26.9
+  },
+  {
+    "company": "LG Electronics 62",
+    "role": "Network Engineer",
+    "required_skills": [
+      "signal processing",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 3.3
+  },
+  {
+    "company": "Cisco 63",
+    "role": "Network Engineer",
+    "required_skills": [
+      "verilog",
+      "signal processing",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 27.5
+  },
+  {
+    "company": "Cisco 64",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "vlsi",
+      "pcb design",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 28.1
+  },
+  {
+    "company": "Broadcom 65",
+    "role": "Network Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 8.1
+  },
+  {
+    "company": "Nvidia 66",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 32.8
+  },
+  {
+    "company": "Micron 67",
+    "role": "Network Engineer",
+    "required_skills": [
+      "verilog",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 26.5
+  },
+  {
+    "company": "Qualcomm 68",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "embedded c",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 44.9
+  },
+  {
+    "company": "Qualcomm 69",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 35.6
+  },
+  {
+    "company": "Micron 70",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 3.7
+  },
+  {
+    "company": "Broadcom 71",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "embedded c",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 14.8
+  },
+  {
+    "company": "Broadcom 72",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "pcb design",
+      "signal processing",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 24.7
+  },
+  {
+    "company": "LG Electronics 73",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "signal processing",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 41.5
+  },
+  {
+    "company": "Samsung Electronics 74",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 23.4
+  },
+  {
+    "company": "Intel 75",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 31.1
+  },
+  {
+    "company": "LG Electronics 76",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "pcb design",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 12.4
+  },
+  {
+    "company": "Broadcom 77",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "signal processing",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 6,
+    "package_lpa": 39.1
+  },
+  {
+    "company": "Broadcom 78",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 10,
+    "package_lpa": 30.2
+  },
+  {
+    "company": "Micron 79",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "vlsi",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 42.0
+  },
+  {
+    "company": "Qualcomm 80",
+    "role": "Network Engineer",
+    "required_skills": [
+      "embedded c",
+      "pcb design",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 44.0
+  },
+  {
+    "company": "Nvidia 81",
+    "role": "Network Engineer",
+    "required_skills": [
+      "pcb design",
+      "verilog",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 4,
+    "package_lpa": 16.0
+  },
+  {
+    "company": "MediaTek 82",
+    "role": "Embedded Engineer",
+    "required_skills": [
+      "verilog",
+      "pcb design",
+      "vlsi"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 27.6
+  },
+  {
+    "company": "LG Electronics 83",
+    "role": "Network Engineer",
+    "required_skills": [
+      "vlsi",
+      "pcb design",
+      "verilog"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 5,
+    "package_lpa": 16.0
+  },
+  {
+    "company": "Texas Instruments 84",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "signal processing",
+      "vlsi",
+      "embedded c"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 33.7
+  },
+  {
+    "company": "Intel 85",
+    "role": "Network Engineer",
+    "required_skills": [
+      "embedded c",
+      "vlsi",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 7,
+    "package_lpa": 12.6
+  },
+  {
+    "company": "Broadcom 86",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "vlsi",
+      "embedded c",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 16.9
+  },
+  {
+    "company": "Micron 87",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "vlsi",
+      "pcb design",
+      "signal processing"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 8,
+    "package_lpa": 21.6
+  },
+  {
+    "company": "Intel 88",
+    "role": "VLSI Engineer",
+    "required_skills": [
+      "signal processing",
+      "embedded c",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 9,
+    "package_lpa": 27.8
+  },
+  {
+    "company": "Broadcom 89",
+    "role": "Hardware Engineer",
+    "required_skills": [
+      "verilog",
+      "embedded c",
+      "pcb design"
+    ],
+    "eligible_branches": [
+      "ece"
+    ],
+    "difficulty": 3,
+    "package_lpa": 20.1
+  }
+]

@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-[#f5f5f7] text-[#111111] antialiased;
+  }
+
+  html.dark {
+    @apply bg-[#09090b] text-[#f5f5f7];
+  }
+
+  body {
+    @apply min-h-screen bg-transparent font-sans;
+  }
+
+  * {
+    @apply border-neutral-200 dark:border-neutral-800;
+  }
+}
+
+body {
+  @apply bg-transparent;
+}
+
+.app-shell {
+  @apply min-h-screen px-4 py-6 sm:px-6 lg:px-8;
+  background:
+    radial-gradient(circle at top left, rgba(0, 0, 0, 0.04), transparent 30%),
+    radial-gradient(circle at right top, rgba(0, 0, 0, 0.05), transparent 20%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.92), rgba(245, 245, 247, 1));
+}
+
+html.dark .app-shell {
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.08), transparent 30%),
+    radial-gradient(circle at right top, rgba(255, 255, 255, 0.05), transparent 20%),
+    linear-gradient(to bottom, rgba(16, 16, 18, 0.98), rgba(9, 9, 11, 1));
+}
+
+.page-frame {
+  @apply mx-auto flex w-full max-w-7xl flex-col gap-8;
+}
+
+.hero-shell,
+.panel-shell,
+.recommendation-card,
+.subsection-card,
+.message-shell,
+.metric-card {
+  @apply rounded-[28px] border border-neutral-200 bg-white/80 shadow-[0_18px_50px_rgba(0,0,0,0.05)] backdrop-blur;
+}
+
+html.dark .hero-shell,
+html.dark .panel-shell,
+html.dark .recommendation-card,
+html.dark .subsection-card,
+html.dark .message-shell,
+html.dark .metric-card {
+  @apply border-neutral-800 bg-white/5 shadow-[0_18px_50px_rgba(0,0,0,0.28)];
+}
+
+.hero-shell {
+  @apply flex flex-col gap-8 px-6 py-7 lg:flex-row lg:items-end lg:justify-between lg:px-8 lg:py-9;
+}
+
+.hero-copy {
+  @apply max-w-3xl space-y-3;
+}
+
+.hero-title {
+  @apply max-w-3xl text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl;
+}
+
+.hero-subtitle {
+  @apply max-w-2xl text-sm leading-6 text-neutral-600 dark:text-neutral-300 sm:text-base;
+}
+
+.hero-actions {
+  @apply flex flex-wrap items-center gap-3;
+}
+
+.status-chip,
+.match-pill {
+  @apply inline-flex items-center rounded-full border border-neutral-200 bg-neutral-100 px-3 py-1 text-xs font-medium text-neutral-700 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-200;
+}
+
+.theme-toggle,
+.btn-primary,
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-medium transition;
+}
+
+.theme-toggle,
+.btn-secondary {
+  @apply border border-neutral-200 bg-white text-neutral-900 hover:bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-100 dark:hover:bg-neutral-900;
+}
+
+.btn-primary {
+  @apply bg-neutral-900 text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200;
+}
+
+.content-grid {
+  @apply grid items-start gap-8 xl:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)];
+}
+
+.hero-metrics,
+.analysis-grid {
+  @apply grid gap-4 md:grid-cols-3;
+}
+
+.recommendation-grid {
+  @apply grid gap-4 lg:grid-cols-2;
+}
+
+.panel-shell,
+.subsection-card,
+.recommendation-card,
+.metric-card,
+.message-shell {
+  @apply px-6 py-6;
+}
+
+.section-header {
+  @apply space-y-2;
+}
+
+.section-kicker,
+.field-label,
+.analysis-label,
+.section-inline-title,
+.subsection-title,
+.metric-label {
+  @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-neutral-500 dark:text-neutral-400;
+}
+
+.section-title {
+  @apply text-xl font-semibold tracking-tight sm:text-2xl;
+}
+
+.section-muted,
+.field-hint,
+.analysis-copy,
+.metric-hint,
+.company-meta {
+  @apply text-sm leading-6 text-neutral-600 dark:text-neutral-300;
+}
+
+.metric-value {
+  @apply mt-2 text-3xl font-semibold tracking-tight;
+}
+
+.analysis-note {
+  @apply mt-6 flex flex-col gap-4 rounded-[24px] border border-neutral-200 bg-neutral-50 px-5 py-5 dark:border-neutral-800 dark:bg-neutral-950/50 lg:flex-row lg:items-end lg:justify-between;
+}
+
+.analysis-stats {
+  @apply flex flex-wrap gap-3 text-xs font-medium text-neutral-500 dark:text-neutral-400;
+}
+
+.field {
+  @apply w-full rounded-2xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition placeholder:text-neutral-400 focus:border-neutral-400 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-100 dark:focus:border-neutral-600;
+}
+
+.chip-row {
+  @apply flex flex-wrap gap-2;
+}
+
+.chip {
+  @apply rounded-full border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-400 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-300 dark:hover:border-neutral-600 dark:hover:text-neutral-100;
+}
+
+.chip-selected {
+  @apply border-neutral-900 bg-neutral-900 text-white hover:border-neutral-900 hover:text-white dark:border-white dark:bg-white dark:text-neutral-950;
+}
+
+.action-row {
+  @apply flex flex-wrap gap-3 pt-2;
+}
+
+.progress-track {
+  @apply mt-3 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900;
+}
+
+.progress-fill {
+  @apply h-1.5 rounded-full bg-neutral-900 dark:bg-white;
+}
+
+.recommendation-card {
+  @apply border-neutral-200;
+}
+
+.company-title {
+  @apply text-base font-semibold tracking-tight sm:text-lg;
+}
+
+.subsection-card {
+  @apply mt-4;
+}
+
+.subsection-grid {
+  @apply mt-4 grid items-stretch gap-4 lg:grid-cols-2;
+}
+
+.right-rail {
+  @apply flex flex-col gap-8;
+}
+
+.recommendations-section {
+  @apply w-full;
+}
+
+@media (min-width: 1280px) {
+  .right-rail {
+    @apply sticky top-8 self-start;
+  }
+}
+
+@media (max-width: 1279px) {
+  .content-grid {
+    @apply grid-cols-1;
+  }
+}
+
